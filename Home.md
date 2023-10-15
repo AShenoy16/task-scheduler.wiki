@@ -22,12 +22,24 @@ Our source code consists of two algorithms: A-star and Branch and Bound, each lo
 To execute the project, use the following command:
 `java -jar scheduler.jar INPUT.dot P [OPTIONS]`
 
-## **Options**
+## Options
 
-* -o OUTPUT: Write the algorithm's output to a custom-named output file. For example, you can use -o custom_output to specify a custom output filename. If not specified, the default output file will be named INPUT-output.dot. Feel free to customize the output filename as needed to analyze the results.
-Note: Ensure that the INPUT.dot file is in the same location as the scheduler.jar file for proper execution.
+- `-o OUTPUT`: Write the algorithm's output to a custom-named output file. For example, you can use `-o custom_output` to specify a custom output filename. If not specified, the default output file will be named `INPUT-output.dot`. Feel free to customize the output filename as needed to analyze the results.
+- `-p N`: Adjust 'N', uses 'N' cores for parallel execution (default is sequential)
+- `-v`: Option display visualisation GUI the search algorithm 
 
-## **Example Usage**
+**Note:** Ensure that the `INPUT.dot` file is in the same location as the `scheduler.jar` file for proper execution.
+
+## Example Usage
 
 To execute the A-star algorithm with 2 processors using the 'Nodes_7_OutTree.dot' input file and generate an output DOT file with the custom name 'customOutput.dot', run the following command:
-`java -jar scheduler.jar Nodes_7_OutTree.dot 2 -o customOutput`
+
+```bash
+java -jar scheduler.jar Nodes_7_OutTree.dot 2 -o customOutput
+```
+
+To execute the Branch and Bound algorithm with 2 processors using the 'Nodes_7_OutTree.dot' input file, enabling visualisation, enabling parallisation on 4 cores, and generate an output DOT file with the custom name 'customOutput.dot', run the following command:
+
+```bash
+java -jar scheduler.jar Nodes_7_OutTree.dot 2 -o customOutput -v -p 4
+```
