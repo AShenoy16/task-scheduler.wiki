@@ -1,6 +1,6 @@
 Welcome to the project-2-project-2-team-10 wiki!
 
-This project revolves around the application of artificial intelligence and parallel processing to solve a challenging scheduling problem, with a strong focus on speed and performance. It is conducted in collaboration with the client, Mr. Oliver Sinnen, from the Big-As Parallel Computing Centre. The primary objective is to develop a software engineering-based solution for efficient task scheduling on parallel computer systems while ensuring rapid execution. The project involves tackling the complex scheduling problem through a branch-and-bound type algorithm, coupled with parallelisation to utilise multiple processors for enhanced solution exploration, and enabling visualisation of this algorithm.
+This project revolves around the application of artificial intelligence and parallel processing to solve a challenging scheduling problem, with a strong focus on speed and performance. It is conducted in collaboration with the client, Oliver Sinnen, from the Big-As Parallel Computing Centre. The primary objective is to develop a software engineering-based solution for efficient task scheduling on parallel computer systems while ensuring rapid execution. The project involves tackling the complex scheduling problem through a branch-and-bound type algorithm, coupled with parallelisation to utilise multiple processors for enhanced solution exploration, and enabling visualisation of this algorithm.
 
 
 ## **Source Code**
