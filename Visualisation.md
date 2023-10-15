@@ -1,4 +1,3 @@
-# **Visualisation**
 Visualisation of the search algorithm was implemented using the Branch and Bound Algorithm rather than A*. This was because ...
 Visualising the Branch and Bound algorithm for task scheduling can provide insights into how the algorithm optimally assigns tasks to processors while considering dependencies and constraints. The visualisation was done using JavaFX for both the sequential and parallel to dynamically update the UI to visualise the implementations of the Branch and Bound algorithm.
 
