@@ -1,4 +1,4 @@
-Branch and Bound algorithm is used for solving scheduling problems in parallel computing. It explores possible task schedules, prunes the search space, and maintains information about the best-found solutions. Additionally, it supports visualization and provides a means to output the results of the algorithm.
+Branch and Bound algorithm is used for solving scheduling problems in parallel computing. It explores possible task schedules, prunes the search space, and maintains information about the best-found solutions. Additionally, it supports visualisation and provides a means to output the results of the algorithm.
 
 # **Sequential**
 ### Initialisation
@@ -10,13 +10,13 @@ The dfs method, performs a depth-first search within a branch and bound framewor
 ### Partial Solutions
 The algorithm maintains partial solutions, represented by the PartialSolution class, which include information about scheduled tasks, processor allocation, and other relevant data.
 
-### Visualization and Output
-The code also includes methods for displaying the current path, checking if a destination node's dependencies are fully visited, and handling visualization through the VisualisationController. It tracks the progress of the algorithm and outputs information about the best-found solutions.
+### Visualisation and Output
+The code also includes methods for displaying the current path, checking if a destination node's dependencies are fully visited, and handling visualisation through the VisualisationController. It tracks the progress of the algorithm and outputs information about the best-found solutions.
 
 
 
 # **Parallel**
-The parallelised Branch and Bound algorithm is designed off the sequential branch and bound algorithm to address scheduling problems in the context of task assignment to multiple processors. It leverages the Fork-Join framework for parallel execution, processing different parts of the search space concurrently to improve performance. It maintains information about the best-found solutions and supports visualization and output of the results.
+The parallelised Branch and Bound algorithm is designed off the sequential branch and bound algorithm to address scheduling problems in the context of task assignment to multiple processors. It leverages the Fork-Join framework for parallel execution, processing different parts of the search space concurrently to improve performance. It maintains information about the best-found solutions and supports visualisation and output of the results.
 
 
 ### Initialisation
