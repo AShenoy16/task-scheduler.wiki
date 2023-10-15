@@ -1,4 +1,4 @@
-The A* algorithm is a search algorithm that finds the shortest path/optimal solution while considering the cost associated with each path. The A* algorithm is employed to efficiently schedule tasks in a graph while considering various factors like task dependencies and processor constraints. The algorithm is adapted to schedule tasks in a graph, where each task has a duration and dependencies on other tasks. The algorithm efficiently explores different task scheduling options to minimize the schedule's completion time.
+The A* algorithm is a search algorithm that finds the shortest path/optimal solution while considering the cost associated with each path. The A* algorithm is employed to efficiently schedule tasks in a graph while considering various factors like task dependencies and processor constraints. The algorithm is adapted to schedule tasks in a graph, where each task has a duration and dependencies on other tasks. The algorithm efficiently explores different task scheduling options to minimise the schedule's completion time.
 
 # **Sequential**
 ### Initialisation
@@ -32,7 +32,7 @@ Within each thread, the algorithm explores partial schedules in parallel. It mai
 Each thread generates new partial schedules by identifying free nodes, processors, and dependencies. These schedules are added to the priority queue for exploration. Parallelisation in this step accelerates the exploration process and can lead to faster convergence.
 
 ### Pruning and Validation
-Similar to the non-parallelized version, the algorithm performs pruning by discarding invalid schedules or those already explored. Pruning helps to maintain the efficiency of the search.
+Similar to the non-parallelised version, the algorithm performs pruning by discarding invalid schedules or those already explored. Pruning helps to maintain the efficiency of the search.
 
 ### Result and Performance
 When the optimal schedule is found, the algorithm records the global cost, terminates all threads, and returns the optimal schedule. The parallelisation strategy, when used effectively, can significantly improve performance, especially for complex scheduling problems.
